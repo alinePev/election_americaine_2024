@@ -97,14 +97,6 @@ Les données enrichies sont visualisées dans Power BI en se connectant à Postg
 
 ---
 
-## Auteur
-
-**Moctarr Basiru King Rahman**  
-Étudiant en Mastère Data Engineering à l'ECE Paris  
-[LinkedIn](https://www.linkedin.com/in/moctarr-basiru-king-rahman-7337a5214) | [Email](mailto:moctarrbasiru.kingrahman@edu.ece.fr)
-
----
-
 ## Licence
 
 Ce projet est distribué sous la licence [MIT](./LICENSE).
